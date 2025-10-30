@@ -12,12 +12,12 @@
     <p>Pedasnya Bikin Ketagihan 🔥</p>
   </header>
 
-  <!-- Kategori Navigasi -->
+  <!-- Kategori -->
   <div class="category-grid">
-    <div class="category-box" onclick="document.getElementById('paket').scrollIntoView({behavior:'smooth'})">Paket</div>
-    <div class="category-box" onclick="document.getElementById('makanan').scrollIntoView({behavior:'smooth'})">Makanan</div>
-    <div class="category-box" onclick="document.getElementById('minuman').scrollIntoView({behavior:'smooth'})">Minuman</div>
-    <div class="category-box" onclick="document.getElementById('lainnya').scrollIntoView({behavior:'smooth'})">Lainnya</div>
+    <div class="category-box" onclick="document.getElementById('paket').scrollIntoView({behavior: 'smooth'})">Paket</div>
+    <div class="category-box" onclick="document.getElementById('makanan').scrollIntoView({behavior: 'smooth'})">Makanan</div>
+    <div class="category-box" onclick="document.getElementById('minuman').scrollIntoView({behavior: 'smooth'})">Minuman</div>
+    <div class="category-box" onclick="document.getElementById('lainnya').scrollIntoView({behavior: 'smooth'})">Lainnya</div>
   </div>
 
   <main>
@@ -25,44 +25,95 @@
     <section id="paket">
       <h2>🍱 Paket Ayam Geprek LOL</h2>
       <div class="menu-container">
+
+        <!-- Paket Senyum -->
         <div class="menu-item">
-          <img src="images/senyum.png" alt="Paket Senyum">
+          <img src="senyum.png" alt="Paket Senyum">
           <h3>😁 Paket Senyum</h3>
-          <p>Nasi + Ayam Geprek Original + Lalapan + Es Teh Manis</p>
+          <p>
+            Buat yang mau makan enak tapi tetep hemat!<br><br>
+            <strong>Isi:</strong><br>
+            🍗 Ayam geprek original (level sambal bisa pilih)<br>
+            🍚 Nasi putih pulen<br>
+            🥬 Lalapan segar (timun, kol, kemangi)<br>
+            🌶️ Sambal bawang khas LOL<br>
+            🍹 Es teh manis<br><br>
+            🧠 Cocok buat pelanggan yang mau simple tapi nikmat.
+          </p>
           <span class="price">Rp15.000</span>
-          <button data-name="Paket Senyum" data-price="15000">Tambah</button>
+          <button class="add-to-cart" data-name="Paket Senyum" data-price="15000">Tambah</button>
         </div>
 
+        <!-- Paket Ireng -->
         <div class="menu-item">
-          <img src="images/ireng.png" alt="Paket Ireng">
+          <img src="ireng.png" alt="Paket Ireng">
           <h3>🌑 Paket Ireng</h3>
-          <p>Ayam Geprek Bumbu Hitam + Nasi Uduk + Es Jeruk</p>
+          <p>
+            Buat penggemar rasa smoky pedas gahar! Ayamnya item bukan karena gosong, tapi karena bumbu rahasia 😎<br><br>
+            <strong>Isi:</strong><br>
+            🍗 Ayam geprek bumbu hitam (bumbu kecap manis + lada hitam khas)<br>
+            🍚 Nasi uduk gurih<br>
+            🍢 Tahu & tempe goreng<br>
+            🌶️ Sambal korek hitam<br>
+            🍊 Es jeruk<br><br>
+            🔥 Cocok buat yang suka pedas manis gurih khas warkop elit.
+          </p>
           <span class="price">Rp18.000</span>
-          <button data-name="Paket Ireng" data-price="18000">Tambah</button>
+          <button class="add-to-cart" data-name="Paket Ireng" data-price="18000">Tambah</button>
         </div>
 
+        <!-- Paket Sajojo -->
         <div class="menu-item">
-          <img src="images/sajojo.png" alt="Paket Sajojo">
+          <img src="sajojo.png" alt="Paket Sajojo">
           <h3>💃 Paket Sajojo</h3>
-          <p>Ayam Geprek Sambal Rica + Tumis Kangkung + Es Milo</p>
+          <p>
+            Nuansa Papua meriah di setiap gigitan 💃<br><br>
+            <strong>Isi:</strong><br>
+            🍗 Ayam geprek sambal rica-rica<br>
+            🍚 Nasi putih / nasi kuning<br>
+            🥬 Tumis kangkung<br>
+            🍘 Kerupuk udang<br>
+            🥤 Es Milo<br><br>
+            🎶 Bumbunya pedas, rasanya nendang, bikin goyang kepala!
+          </p>
           <span class="price">Rp22.000</span>
-          <button data-name="Paket Sajojo" data-price="22000">Tambah</button>
+          <button class="add-to-cart" data-name="Paket Sajojo" data-price="22000">Tambah</button>
         </div>
 
+        <!-- Paket Latah -->
         <div class="menu-item">
-          <img src="images/latah.png" alt="Paket Latah">
+          <img src="latah.png" alt="Paket Latah">
           <h3>😜 Paket Latah</h3>
-          <p>Ayam Super Pedas + Kol Goreng + Air Mineral</p>
+          <p>
+            Sekali coba, langsung “kaget tapi nagih!” 🔥<br><br>
+            <strong>Isi:</strong><br>
+            🍗 Ayam geprek super pedas (level 5–10)<br>
+            🍚 Nasi putih<br>
+            🍢 Tahu crispy + sambal keju<br>
+            🥬 Kol goreng kriuk<br>
+            💧 Air mineral<br><br>
+            💥 Buat pencinta sensasi pedas gila-gilaan!
+          </p>
           <span class="price">Rp25.000</span>
-          <button data-name="Paket Latah" data-price="25000">Tambah</button>
+          <button class="add-to-cart" data-name="Paket Latah" data-price="25000">Tambah</button>
         </div>
 
+        <!-- Paket Tawa -->
         <div class="menu-item">
-          <img src="images/tawa.png" alt="Paket Tawa">
+          <img src="tawa.png" alt="Paket Tawa">
           <h3>😂 Paket Tawa</h3>
-          <p>2 Potong Ayam Geprek + Nasi Liwet + Es Teh & Es Jeruk</p>
+          <p>
+            Paket ramean biar makan makin heboh bareng temen 😆<br><br>
+            <strong>Isi:</strong><br>
+            🍗 2 potong ayam geprek (campur sambal bawang & sambal matah)<br>
+            🍚 Nasi liwet / nasi putih (2 porsi)<br>
+            🍢 Tahu + tempe + kol goreng<br>
+            🥬 Lalapan + sambal refill<br>
+            🍹 2 minuman (Es teh & Es jeruk)<br><br>
+            🍗 Cocok buat makan bareng pasangan, temen nongkrong, atau keluarga.
+          </p>
           <span class="price">Rp27.000</span>
-          <button data-name="Paket Tawa" data-price="27000">Tambah</button>
+          <button class="add-to-cart" data-name="Paket Tawa" data-price="27000">Tambah</button>
         </div>
       </div>
     </section>
@@ -72,43 +123,51 @@
       <h2>🍗 Makanan Tambahan</h2>
       <div class="menu-container">
         <div class="menu-item">
-          <img src="images/ayam-geprek.png" alt="Ayam Geprek Original">
+          <img src="ayam-geprek.png" alt="Ayam Geprek Original">
           <h3>Ayam Geprek Original</h3>
-          <p>Ayam goreng crispy digeprek sambal bawang pedas khas LOL 🔥</p>
+          <p>Ayam goreng crispy yang digeprek dengan sambal bawang pedas khas LOL! 🔥</p>
           <span class="price">Rp10.000</span>
-          <button data-name="Ayam Geprek Original" data-price="10000">Tambah</button>
+          <button class="add-to-cart" data-name="Ayam Geprek Original" data-price="10000">Tambah</button>
         </div>
 
         <div class="menu-item">
-          <img src="images/ayam-hitam.png" alt="Ayam Bumbu Hitam">
+          <img src="ayam-hitam.png" alt="Ayam Bumbu Hitam">
           <h3>Ayam Bumbu Hitam</h3>
-          <p>Ayam goreng dengan saus kecap manis & lada hitam gurih 😎</p>
+          <p>Ayam goreng disiram saus kecap manis dan lada hitam — gurih dan smoky 😎</p>
           <span class="price">Rp12.000</span>
-          <button data-name="Ayam Bumbu Hitam" data-price="12000">Tambah</button>
+          <button class="add-to-cart" data-name="Ayam Bumbu Hitam" data-price="12000">Tambah</button>
         </div>
 
         <div class="menu-item">
-          <img src="images/tahu.png" alt="Tahu Goreng">
+          <img src="ayam-matah.png" alt="Ayam Sambal Matah">
+          <h3>Ayam Sambal Matah</h3>
+          <p>Aroma sereh dan bawang bali yang meledak di mulut! 💥</p>
+          <span class="price">Rp12.000</span>
+          <button class="add-to-cart" data-name="Ayam Sambal Matah" data-price="12000">Tambah</button>
+        </div>
+
+        <div class="menu-item">
+          <img src="tahu.png" alt="Tahu Goreng">
           <h3>Tahu Goreng</h3>
-          <p>Gurih dan renyah, cocok buat teman nasi!</p>
+          <p>Gurih, lembut di dalam, kriuk di luar. Teman setia si ayam geprek!</p>
           <span class="price">Rp4.000</span>
-          <button data-name="Tahu Goreng" data-price="4000">Tambah</button>
+          <button class="add-to-cart" data-name="Tahu Goreng" data-price="4000">Tambah</button>
         </div>
 
         <div class="menu-item">
-          <img src="images/tempe.png" alt="Tempe Goreng">
+          <img src="tempe.png" alt="Tempe Goreng">
           <h3>Tempe Goreng</h3>
-          <p>Tempe krispi khas warung geprek.</p>
+          <p>Tempe tipis gurih, kriuk di setiap gigitannya 😋</p>
           <span class="price">Rp4.000</span>
-          <button data-name="Tempe Goreng" data-price="4000">Tambah</button>
+          <button class="add-to-cart" data-name="Tempe Goreng" data-price="4000">Tambah</button>
         </div>
 
         <div class="menu-item">
-          <img src="images/kol.png" alt="Kol Goreng">
+          <img src="kol.png" alt="Kol Goreng">
           <h3>Kol Goreng</h3>
-          <p>Kol digoreng hingga renyah, wajib coba!</p>
+          <p>Kol digoreng hingga kecoklatan, renyah banget! 🥬</p>
           <span class="price">Rp4.000</span>
-          <button data-name="Kol Goreng" data-price="4000">Tambah</button>
+          <button class="add-to-cart" data-name="Kol Goreng" data-price="4000">Tambah</button>
         </div>
       </div>
     </section>
@@ -118,35 +177,43 @@
       <h2>🥤 Minuman Segar</h2>
       <div class="menu-container">
         <div class="menu-item">
-          <img src="images/es-teh.png" alt="Es Teh Manis">
+          <img src="es-teh.png" alt="Es Teh Manis">
           <h3>Es Teh Manis</h3>
-          <p>Minuman sejuta umat — manis, dingin, nyegerin!</p>
+          <p>Minuman sejuta umat — manis, dingin, dan nyegerin!</p>
           <span class="price">Rp5.000</span>
-          <button data-name="Es Teh Manis" data-price="5000">Tambah</button>
+          <button class="add-to-cart" data-name="Es Teh Manis" data-price="5000">Tambah</button>
         </div>
 
         <div class="menu-item">
-          <img src="images/es-jeruk.png" alt="Es Jeruk">
+          <img src="es-jeruk.png" alt="Es Jeruk">
           <h3>Es Jeruk Segar</h3>
-          <p>Perasan jeruk asli, asem manis netralin pedas 🔥</p>
+          <p>Perasan jeruk asli, asem manis pas buat netralin pedas 🔥</p>
           <span class="price">Rp6.000</span>
-          <button data-name="Es Jeruk" data-price="6000">Tambah</button>
+          <button class="add-to-cart" data-name="Es Jeruk" data-price="6000">Tambah</button>
         </div>
 
         <div class="menu-item">
-          <img src="images/kopisusu.png" alt="Es Kopi Susu">
+          <img src="kopisusu.png" alt="Es Kopi Susu">
           <h3>Es Kopi Susu</h3>
           <p>Kopi creamy dingin, nikmat buat ngilangin ngantuk 😎</p>
           <span class="price">Rp8.000</span>
-          <button data-name="Es Kopi Susu" data-price="8000">Tambah</button>
+          <button class="add-to-cart" data-name="Es Kopi Susu" data-price="8000">Tambah</button>
         </div>
 
         <div class="menu-item">
-          <img src="images/air.png" alt="Air Mineral">
+          <img src="kopihitam.png" alt="Kopi Hitam">
+          <h3>Kopi Hitam</h3>
+          <p>Hitam, pekat, dan mantap. Teman ngobrol paling jujur ☕</p>
+          <span class="price">Rp7.000</span>
+          <button class="add-to-cart" data-name="Kopi Hitam" data-price="7000">Tambah</button>
+        </div>
+
+        <div class="menu-item">
+          <img src="air.png" alt="Air Mineral">
           <h3>Air Mineral</h3>
-          <p>Kesegaran murni untuk melengkapi santapan.</p>
+          <p>Biar pedasnya hilang, minum ini aja 💧</p>
           <span class="price">Rp4.000</span>
-          <button data-name="Air Mineral" data-price="4000">Tambah</button>
+          <button class="add-to-cart" data-name="Air Mineral" data-price="4000">Tambah</button>
         </div>
       </div>
     </section>
@@ -156,34 +223,50 @@
       <h2>🍴 Lainnya</h2>
       <div class="menu-container">
         <div class="menu-item">
-          <img src="images/lalapan.png" alt="Lalapan">
+          <img src="lalapan.png" alt="Lalapan">
           <h3>Lalapan Segar</h3>
-          <p>Timun, kol, kemangi bikin gigitan makin seger 🥗</p>
+          <p>Timun, kol, dan kemangi yang bikin gigitan makin seger 🥗</p>
           <span class="price">Rp3.000</span>
-          <button data-name="Lalapan" data-price="3000">Tambah</button>
+          <button class="add-to-cart" data-name="Lalapan" data-price="3000">Tambah</button>
         </div>
 
         <div class="menu-item">
-          <img src="images/sambal.png" alt="Sambal Refill">
+          <img src="sambal.png" alt="Sambal Geprek">
           <h3>Sambal Geprek Refill</h3>
-          <p>Refill sambal bawang khas LOL biar makin pedas 🌶️</p>
+          <p>Biar tambah pedas, refill sambal bawang khas LOL! 🌶️</p>
           <span class="price">Rp2.000</span>
-          <button data-name="Sambal Geprek Refill" data-price="2000">Tambah</button>
+          <button class="add-to-cart" data-name="Sambal Geprek Refill" data-price="2000">Tambah</button>
         </div>
 
         <div class="menu-item">
-          <img src="images/kerupuk.png" alt="Kerupuk Udang">
+          <img src="bumbu-hitam.png" alt="Bumbu Hitam">
+          <h3>Bumbu Hitam Khas</h3>
+          <p>Bumbu smoky manis pedas yang bikin ketagihan 😋</p>
+          <span class="price">Rp3.000</span>
+          <button class="add-to-cart" data-name="Bumbu Hitam" data-price="3000">Tambah</button>
+        </div>
+
+        <div class="menu-item">
+          <img src="matah.png" alt="Sambal Matah">
+          <h3>Sambal Matah Bali</h3>
+          <p>Sambal khas Bali dengan aroma sereh dan bawang menggoda!</p>
+          <span class="price">Rp3.000</span>
+          <button class="add-to-cart" data-name="Sambal Matah" data-price="3000">Tambah</button>
+        </div>
+
+        <div class="menu-item">
+          <img src="kerupuk.png" alt="Kerupuk Udang">
           <h3>Kerupuk Udang</h3>
           <p>Renyaahhh banget! Tambahan wajib di setiap piring 😍</p>
           <span class="price">Rp2.000</span>
-          <button data-name="Kerupuk Udang" data-price="2000">Tambah</button>
+          <button class="add-to-cart" data-name="Kerupuk Udang" data-price="2000">Tambah</button>
         </div>
       </div>
     </section>
 
     <!-- KERANJANG -->
     <section id="cart">
-      <h3 style="color:#ff6600;">🛒 Keranjang Pesanan</h3>
+      <h3 style="color: rgb(255, 131, 6);">🛒 Keranjang Pesanan</h3>
       <ul id="cart-items"></ul>
       <p id="total">Total: Rp0</p>
       <button id="clear-cart">Hapus Semua</button>
